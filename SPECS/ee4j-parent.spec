@@ -1,6 +1,6 @@
 Name:		ee4j-parent
 Version:	1.0.1
-Release:	2%{?dist}
+Release:	1%{?dist}
 Summary:	Parent POM file for Eclipse Enterprise for Java projects
 
 License:	EPL-2.0 or GPLv2 with exceptions
@@ -9,7 +9,6 @@ URL:		https://github.com/eclipse-ee4j/ee4j
 Source0:	https://github.com/eclipse-ee4j/ee4j/archive/1.0.1.tar.gz
 
 BuildArch:	noarch
-ExclusiveArch: x86_64
 
 BuildRequires:	maven-local
 
@@ -37,8 +36,5 @@ rm -r %{_builddir}/%{tarball_name}/parent/
 %doc README.md
 
 %changelog
-* Thu Mar 04 2021 Alex Macdonald <almacdon@redhat.com> - 1.0.1-1
-- Add ExclusiveArch: x86_64
-
 * Fri Sep 21 2018 Salman Siddiqui <sasiddiq@redhat.com> - 1.0.1-1
 - Initial packaging
